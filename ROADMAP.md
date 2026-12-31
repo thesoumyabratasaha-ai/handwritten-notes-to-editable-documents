@@ -1,7 +1,7 @@
 # OCR Project Roadmap
 
 ## Week 1 · January 1–7
-- [ ] Create repository and Python environment
+- [X] Create repository and Python environment
 - [ ] Load and display an image
 - [ ] Run pretrained OCR on a handwritten line
 - [ ] Process a complete handwritten page
